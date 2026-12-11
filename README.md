@@ -1,6 +1,6 @@
 # Tanglish Smishing Detection: Data and Code
 
-Data and code for the paper "Tanglish Smishing: A Tamil–English Code-Mixed Scam SMS Corpus and What It Takes to Detect Local Scams Without Flagging Ordinary Tanglish" by Kumar Sundaram and Akash K.
+Data and code for the paper "Tanglish Smishing: A Tamil–English Code-Mixed Scam SMS Corpus and What It Takes to Detect Local Scams Without Flagging Ordinary Tanglish" by Kumar Sundaram and Akash Kumar.
 
 Tanglish is Tamil typed in Roman letters and mixed with English. The repository holds 754 Tanglish scam messages, 4,827 benign Tanglish messages, and the scripts that produce every number, table and figure in the paper.
 
