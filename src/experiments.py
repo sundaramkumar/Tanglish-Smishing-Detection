@@ -8,12 +8,13 @@ Requires results/audit_rows.csv, so run src/audit.py first.
   Experiment 2  Train on all of UCI, test on groups A, B and D, with 95% Wilson
                 intervals (Table 4) and a breakdown by scam type (Table 5).
   Experiment 3  Add Tanglish scams to training, hold out one group, measure
-                held-out recall and the benign probes flagged (Table 6); top
-                spam-weighted features and probe decision scores (Section 5.3).
+                held-out recall and the benign probes flagged (reported in the
+                text of Section 5.3); top spam-weighted features and probe
+                decision scores (extra detail, not in the paper).
 
 Outputs (in results/)
-  results.json   every number reported in Section 5
-  tables.md      Tables 3-6 as they appear in the paper
+  results.json   every number for Experiments 1-3
+  tables.md      Tables 3-5 as they appear in the paper, plus Experiment 3
 
 Run:  python src/experiments.py
 """
@@ -189,7 +190,7 @@ def write_tables(R):
     for r in R["exp2_by_type"]:
         L.append(f"| {r['type']} | {r['n']} | {pct(r['svm_word'])} | {pct(r['svm_char'])} |")
 
-    L += ["", "## Table 6: Held-out group recall and benign probes flagged after adding Tanglish scams\n",
+    L += ["", "## Experiment 3: Held-out group recall and benign probes flagged after adding Tanglish scams (Section 5.3)\n",
           "| Held-out group | MNB (word) | SVM (word) | SVM (char 2-5) | Probes flagged (of 4) |",
           "|---|---|---|---|---|"]
     ks = ["MNB (word)", "SVM (word)", "SVM (char 2-5)"]
@@ -200,13 +201,13 @@ def write_tables(R):
              + " / ".join(str(R["exp2"][k]["benign_probes_flagged"]) for k in ks) + " |")
 
     s = R["probe_decision_scores"]
-    L += ["", "## Section 5.3 details\n",
+    L += ["", "## Extra details (not reported in the paper)\n",
           "Top 25 spam-weighted features, word SVM, UCI + all Tanglish scams:  "
           + ", ".join(R["top_features_adapted"]), "",
           "Top 25 spam-weighted features, word SVM, UCI only:  " + ", ".join(R["top_features_uci_only"]), "",
           "Benign probe decision scores (" + ", ".join(s["ids"]) + "):  UCI only "
           + str(s["uci_only"]) + "  ->  with Tanglish scams " + str(s["with_tanglish_scams"]), "",
-          "UCI-only word SVM weights (Section 5.2):  "
+          "UCI-only word SVM weights:  "
           + ", ".join(f"{w} {c}" for w, c in R["uci_svm_weights"].items())]
     (RESULTS / "tables.md").write_text("\n".join(L) + "\n")
 

@@ -1,0 +1,13 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+._*
+
+# MuRIL quick-check outputs and model cache
+results/muril_tables_quick.md
+results/muril_results_quick.json

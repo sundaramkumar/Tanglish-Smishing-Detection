@@ -1,0 +1,369 @@
+{
+ "signature": {
+  "model": "google/muril-base-cased",
+  "epochs": 3,
+  "lr": 2e-05,
+  "batch_size": 16,
+  "max_len": 128,
+  "seed": 42,
+  "benign_csv": null
+ },
+ "units": {
+  "exp1/fold1": {
+   "en_f1": 0.9571984435797666,
+   "en_fpr": 0.00331858407079646,
+   "en_rec": 0.9629629629629629,
+   "ta_rec": 0.9259259259259259,
+   "n_pairs": 81
+  },
+  "exp1/fold2": {
+   "en_f1": 0.9806949806949807,
+   "en_fpr": 0.0022123893805309734,
+   "en_rec": 0.9767441860465116,
+   "ta_rec": 0.8604651162790697,
+   "n_pairs": 86
+  },
+  "exp1/fold3": {
+   "en_f1": 0.9534883720930233,
+   "en_fpr": 0.0055309734513274336,
+   "en_rec": 0.9879518072289156,
+   "ta_rec": 0.9518072289156626,
+   "n_pairs": 83
+  },
+  "exp1/fold4": {
+   "en_f1": 0.9541984732824428,
+   "en_fpr": 0.006644518272425249,
+   "en_rec": 0.9882352941176471,
+   "ta_rec": 0.9176470588235294,
+   "n_pairs": 85
+  },
+  "exp1/fold5": {
+   "en_f1": 0.9657794676806084,
+   "en_fpr": 0.005537098560354375,
+   "en_rec": 1.0,
+   "ta_rec": 0.8636363636363636,
+   "n_pairs": 88
+  },
+  "exp2": {
+   "A_seed": {
+    "caught": 5,
+    "n": 35,
+    "recall": 0.14285714285714285,
+    "ci95": [
+     6.3,
+     29.4
+    ]
+   },
+   "B_callscript": {
+    "caught": 7,
+    "n": 89,
+    "recall": 0.07865168539325842,
+    "ci95": [
+     3.9,
+     15.4
+    ]
+   },
+   "D_template": {
+    "caught": 57,
+    "n": 89,
+    "recall": 0.6404494382022472,
+    "ci95": [
+     53.7,
+     73.2
+    ]
+   },
+   "all": {
+    "caught": 69,
+    "n": 213,
+    "recall": 0.323943661971831,
+    "ci95": [
+     26.5,
+     38.9
+    ]
+   },
+   "by_type": [
+    {
+     "type": "KYC / bank account",
+     "n": 58,
+     "recall": 0.0
+    },
+    {
+     "type": "Other",
+     "n": 25,
+     "recall": 0.12
+    },
+    {
+     "type": "Prize / lottery",
+     "n": 14,
+     "recall": 0.2857142857142857
+    },
+    {
+     "type": "Government / police",
+     "n": 9,
+     "recall": 0.1111111111111111
+    },
+    {
+     "type": "UPI / payment",
+     "n": 6,
+     "recall": 0.16666666666666666
+    },
+    {
+     "type": "Electricity",
+     "n": 5,
+     "recall": 0.2
+    },
+    {
+     "type": "Courier / parcel",
+     "n": 4,
+     "recall": 0.0
+    },
+    {
+     "type": "Job / task",
+     "n": 3,
+     "recall": 0.6666666666666666
+    }
+   ],
+   "probes": {
+    "ids": [
+     "TX100",
+     "TX118",
+     "TX119",
+     "TX136"
+    ],
+    "scam_probability": [
+     0.021,
+     0.021,
+     0.021,
+     0.021
+    ],
+    "flagged": 0
+   },
+   "benign_tanglish": null
+  },
+  "exp3/A_seed": {
+   "recall": 1.0,
+   "probes_flagged": 2,
+   "probe_scam_probability": [
+    0.986,
+    0.031,
+    0.014,
+    0.987
+   ],
+   "benign_tanglish": null
+  },
+  "exp3/B_callscript": {
+   "recall": 0.9325842696629213,
+   "probes_flagged": 2,
+   "probe_scam_probability": [
+    0.987,
+    0.014,
+    0.014,
+    0.987
+   ],
+   "benign_tanglish": null
+  },
+  "exp3/D_template": {
+   "recall": 1.0,
+   "probes_flagged": 2,
+   "probe_scam_probability": [
+    0.987,
+    0.023,
+    0.02,
+    0.987
+   ],
+   "benign_tanglish": null
+  },
+  "exp456/block1/exp4": {
+   "en_fpr|MuRIL": [
+    7,
+    942
+   ],
+   "ta_fpr|MuRIL": [
+    4,
+    912
+   ],
+   "en_fpr|SVM (word)": [
+    12,
+    942
+   ],
+   "ta_fpr|SVM (word)": [
+    45,
+    912
+   ]
+  },
+  "exp456/block1/exp5": {
+   "en_fpr|MuRIL": [
+    4,
+    942
+   ],
+   "ta_fpr|MuRIL": [
+    378,
+    912
+   ],
+   "en_fpr|SVM (word)": [
+    10,
+    942
+   ],
+   "ta_fpr|SVM (word)": [
+    283,
+    912
+   ]
+  },
+  "exp456/block1/exp6/A_seed/scams_only": {
+   "en_fpr|MuRIL": [
+    5,
+    942
+   ],
+   "ta_fpr|MuRIL": [
+    330,
+    912
+   ],
+   "recall|MuRIL": [
+    35,
+    35
+   ],
+   "en_fpr|SVM (word)": [
+    10,
+    942
+   ],
+   "ta_fpr|SVM (word)": [
+    277,
+    912
+   ],
+   "recall|SVM (word)": [
+    34,
+    35
+   ]
+  },
+  "exp456/block1/exp6/A_seed/with_benign": {
+   "en_fpr|MuRIL": [
+    6,
+    942
+   ],
+   "ta_fpr|MuRIL": [
+    4,
+    912
+   ],
+   "recall|MuRIL": [
+    35,
+    35
+   ],
+   "en_fpr|SVM (word)": [
+    9,
+    942
+   ],
+   "ta_fpr|SVM (word)": [
+    1,
+    912
+   ],
+   "recall|SVM (word)": [
+    31,
+    35
+   ]
+  },
+  "exp456/block1/exp6/B_callscript/scams_only": {
+   "en_fpr|MuRIL": [
+    7,
+    942
+   ],
+   "ta_fpr|MuRIL": [
+    423,
+    912
+   ],
+   "recall|MuRIL": [
+    86,
+    89
+   ],
+   "en_fpr|SVM (word)": [
+    10,
+    942
+   ],
+   "ta_fpr|SVM (word)": [
+    240,
+    912
+   ],
+   "recall|SVM (word)": [
+    80,
+    89
+   ]
+  },
+  "exp456/block1/exp6/B_callscript/with_benign": {
+   "en_fpr|MuRIL": [
+    4,
+    942
+   ],
+   "ta_fpr|MuRIL": [
+    2,
+    912
+   ],
+   "recall|MuRIL": [
+    54,
+    89
+   ],
+   "en_fpr|SVM (word)": [
+    9,
+    942
+   ],
+   "ta_fpr|SVM (word)": [
+    4,
+    912
+   ],
+   "recall|SVM (word)": [
+    63,
+    89
+   ]
+  },
+  "exp456/block1/exp6/D_template/scams_only": {
+   "en_fpr|MuRIL": [
+    8,
+    942
+   ],
+   "ta_fpr|MuRIL": [
+    336,
+    912
+   ],
+   "recall|MuRIL": [
+    89,
+    89
+   ],
+   "en_fpr|SVM (word)": [
+    10,
+    942
+   ],
+   "ta_fpr|SVM (word)": [
+    291,
+    912
+   ],
+   "recall|SVM (word)": [
+    85,
+    89
+   ]
+  },
+  "exp456/block1/exp6/D_template/with_benign": {
+   "en_fpr|MuRIL": [
+    5,
+    942
+   ],
+   "ta_fpr|MuRIL": [
+    5,
+    912
+   ],
+   "recall|MuRIL": [
+    88,
+    89
+   ],
+   "en_fpr|SVM (word)": [
+    9,
+    942
+   ],
+   "ta_fpr|SVM (word)": [
+    2,
+    912
+   ],
+   "recall|SVM (word)": [
+    86,
+    89
+   ]
+  }
+ }
+}

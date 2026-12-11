@@ -1,0 +1,599 @@
+{
+ "config": {
+  "model": "google/muril-base-cased",
+  "epochs": 3,
+  "lr": 2e-05,
+  "batch_size": 16,
+  "max_len": 128,
+  "seed": 42,
+  "device": "mps",
+  "quick": false,
+  "benign_csv": null,
+  "torch": "2.14.1"
+ },
+ "exp1": {
+  "en_f1": 0.9622719474661643,
+  "en_fpr": 0.004648712747086898,
+  "en_rec": 0.9831788500712074,
+  "ta_rec": 0.9038963387161102,
+  "n_pairs": 84.6,
+  "folds_run": 5
+ },
+ "exp2": {
+  "A_seed": {
+   "caught": 5,
+   "n": 35,
+   "recall": 0.14285714285714285,
+   "ci95": [
+    6.3,
+    29.4
+   ]
+  },
+  "B_callscript": {
+   "caught": 7,
+   "n": 89,
+   "recall": 0.07865168539325842,
+   "ci95": [
+    3.9,
+    15.4
+   ]
+  },
+  "D_template": {
+   "caught": 57,
+   "n": 89,
+   "recall": 0.6404494382022472,
+   "ci95": [
+    53.7,
+    73.2
+   ]
+  },
+  "all": {
+   "caught": 69,
+   "n": 213,
+   "recall": 0.323943661971831,
+   "ci95": [
+    26.5,
+    38.9
+   ]
+  },
+  "by_type": [
+   {
+    "type": "KYC / bank account",
+    "n": 58,
+    "recall": 0.0
+   },
+   {
+    "type": "Other",
+    "n": 25,
+    "recall": 0.12
+   },
+   {
+    "type": "Prize / lottery",
+    "n": 14,
+    "recall": 0.2857142857142857
+   },
+   {
+    "type": "Government / police",
+    "n": 9,
+    "recall": 0.1111111111111111
+   },
+   {
+    "type": "UPI / payment",
+    "n": 6,
+    "recall": 0.16666666666666666
+   },
+   {
+    "type": "Electricity",
+    "n": 5,
+    "recall": 0.2
+   },
+   {
+    "type": "Courier / parcel",
+    "n": 4,
+    "recall": 0.0
+   },
+   {
+    "type": "Job / task",
+    "n": 3,
+    "recall": 0.6666666666666666
+   }
+  ],
+  "probes": {
+   "ids": [
+    "TX100",
+    "TX118",
+    "TX119",
+    "TX136"
+   ],
+   "scam_probability": [
+    0.021,
+    0.021,
+    0.021,
+    0.021
+   ],
+   "flagged": 0
+  },
+  "benign_tanglish": null
+ },
+ "exp3": {
+  "A_seed": {
+   "recall": 1.0,
+   "probes_flagged": 2,
+   "probe_scam_probability": [
+    0.986,
+    0.031,
+    0.014,
+    0.987
+   ],
+   "benign_tanglish": null
+  },
+  "B_callscript": {
+   "recall": 0.9325842696629213,
+   "probes_flagged": 2,
+   "probe_scam_probability": [
+    0.987,
+    0.014,
+    0.014,
+    0.987
+   ],
+   "benign_tanglish": null
+  },
+  "D_template": {
+   "recall": 1.0,
+   "probes_flagged": 2,
+   "probe_scam_probability": [
+    0.987,
+    0.023,
+    0.02,
+    0.987
+   ],
+   "benign_tanglish": null
+  }
+ },
+ "exp456": {
+  "blocks": [
+   1
+  ],
+  "exp4/en_fpr": {
+   "MuRIL": {
+    "flagged": 7,
+    "n": 942,
+    "rate": 0.0074309978768577496,
+    "ci95": [
+     0.4,
+     1.5
+    ]
+   },
+   "SVM (word)": {
+    "flagged": 12,
+    "n": 942,
+    "rate": 0.012738853503184714,
+    "ci95": [
+     0.7,
+     2.2
+    ]
+   }
+  },
+  "exp4/ta_fpr": {
+   "MuRIL": {
+    "flagged": 4,
+    "n": 912,
+    "rate": 0.0043859649122807015,
+    "ci95": [
+     0.2,
+     1.1
+    ]
+   },
+   "SVM (word)": {
+    "flagged": 45,
+    "n": 912,
+    "rate": 0.049342105263157895,
+    "ci95": [
+     3.7,
+     6.5
+    ]
+   }
+  },
+  "exp5/en_fpr": {
+   "MuRIL": {
+    "flagged": 4,
+    "n": 942,
+    "rate": 0.004246284501061571,
+    "ci95": [
+     0.2,
+     1.1
+    ]
+   },
+   "SVM (word)": {
+    "flagged": 10,
+    "n": 942,
+    "rate": 0.010615711252653927,
+    "ci95": [
+     0.6,
+     1.9
+    ]
+   }
+  },
+  "exp5/ta_fpr": {
+   "MuRIL": {
+    "flagged": 378,
+    "n": 912,
+    "rate": 0.4144736842105263,
+    "ci95": [
+     38.3,
+     44.7
+    ]
+   },
+   "SVM (word)": {
+    "flagged": 283,
+    "n": 912,
+    "rate": 0.31030701754385964,
+    "ci95": [
+     28.1,
+     34.1
+    ]
+   }
+  },
+  "exp6/A_seed/scams_only/en_fpr": {
+   "MuRIL": {
+    "flagged": 5,
+    "n": 942,
+    "rate": 0.005307855626326964,
+    "ci95": [
+     0.2,
+     1.2
+    ]
+   },
+   "SVM (word)": {
+    "flagged": 10,
+    "n": 942,
+    "rate": 0.010615711252653927,
+    "ci95": [
+     0.6,
+     1.9
+    ]
+   }
+  },
+  "exp6/A_seed/scams_only/ta_fpr": {
+   "MuRIL": {
+    "flagged": 330,
+    "n": 912,
+    "rate": 0.3618421052631579,
+    "ci95": [
+     33.1,
+     39.4
+    ]
+   },
+   "SVM (word)": {
+    "flagged": 277,
+    "n": 912,
+    "rate": 0.30372807017543857,
+    "ci95": [
+     27.5,
+     33.4
+    ]
+   }
+  },
+  "exp6/A_seed/scams_only/recall": {
+   "MuRIL": {
+    "flagged": 35,
+    "n": 35,
+    "rate": 1.0,
+    "ci95": [
+     90.1,
+     100.0
+    ]
+   },
+   "SVM (word)": {
+    "flagged": 34,
+    "n": 35,
+    "rate": 0.9714285714285714,
+    "ci95": [
+     85.5,
+     99.5
+    ]
+   }
+  },
+  "exp6/A_seed/with_benign/en_fpr": {
+   "MuRIL": {
+    "flagged": 6,
+    "n": 942,
+    "rate": 0.006369426751592357,
+    "ci95": [
+     0.3,
+     1.4
+    ]
+   },
+   "SVM (word)": {
+    "flagged": 9,
+    "n": 942,
+    "rate": 0.009554140127388535,
+    "ci95": [
+     0.5,
+     1.8
+    ]
+   }
+  },
+  "exp6/A_seed/with_benign/ta_fpr": {
+   "MuRIL": {
+    "flagged": 4,
+    "n": 912,
+    "rate": 0.0043859649122807015,
+    "ci95": [
+     0.2,
+     1.1
+    ]
+   },
+   "SVM (word)": {
+    "flagged": 1,
+    "n": 912,
+    "rate": 0.0010964912280701754,
+    "ci95": [
+     0.0,
+     0.6
+    ]
+   }
+  },
+  "exp6/A_seed/with_benign/recall": {
+   "MuRIL": {
+    "flagged": 35,
+    "n": 35,
+    "rate": 1.0,
+    "ci95": [
+     90.1,
+     100.0
+    ]
+   },
+   "SVM (word)": {
+    "flagged": 31,
+    "n": 35,
+    "rate": 0.8857142857142857,
+    "ci95": [
+     74.0,
+     95.5
+    ]
+   }
+  },
+  "exp6/B_callscript/scams_only/en_fpr": {
+   "MuRIL": {
+    "flagged": 7,
+    "n": 942,
+    "rate": 0.0074309978768577496,
+    "ci95": [
+     0.4,
+     1.5
+    ]
+   },
+   "SVM (word)": {
+    "flagged": 10,
+    "n": 942,
+    "rate": 0.010615711252653927,
+    "ci95": [
+     0.6,
+     1.9
+    ]
+   }
+  },
+  "exp6/B_callscript/scams_only/ta_fpr": {
+   "MuRIL": {
+    "flagged": 423,
+    "n": 912,
+    "rate": 0.46381578947368424,
+    "ci95": [
+     43.2,
+     49.6
+    ]
+   },
+   "SVM (word)": {
+    "flagged": 240,
+    "n": 912,
+    "rate": 0.2631578947368421,
+    "ci95": [
+     23.6,
+     29.3
+    ]
+   }
+  },
+  "exp6/B_callscript/scams_only/recall": {
+   "MuRIL": {
+    "flagged": 86,
+    "n": 89,
+    "rate": 0.9662921348314607,
+    "ci95": [
+     90.6,
+     98.8
+    ]
+   },
+   "SVM (word)": {
+    "flagged": 80,
+    "n": 89,
+    "rate": 0.898876404494382,
+    "ci95": [
+     81.9,
+     94.6
+    ]
+   }
+  },
+  "exp6/B_callscript/with_benign/en_fpr": {
+   "MuRIL": {
+    "flagged": 4,
+    "n": 942,
+    "rate": 0.004246284501061571,
+    "ci95": [
+     0.2,
+     1.1
+    ]
+   },
+   "SVM (word)": {
+    "flagged": 9,
+    "n": 942,
+    "rate": 0.009554140127388535,
+    "ci95": [
+     0.5,
+     1.8
+    ]
+   }
+  },
+  "exp6/B_callscript/with_benign/ta_fpr": {
+   "MuRIL": {
+    "flagged": 2,
+    "n": 912,
+    "rate": 0.0021929824561403508,
+    "ci95": [
+     0.1,
+     0.8
+    ]
+   },
+   "SVM (word)": {
+    "flagged": 4,
+    "n": 912,
+    "rate": 0.0043859649122807015,
+    "ci95": [
+     0.2,
+     1.1
+    ]
+   }
+  },
+  "exp6/B_callscript/with_benign/recall": {
+   "MuRIL": {
+    "flagged": 54,
+    "n": 89,
+    "rate": 0.6067415730337079,
+    "ci95": [
+     50.3,
+     70.2
+    ]
+   },
+   "SVM (word)": {
+    "flagged": 63,
+    "n": 89,
+    "rate": 0.7078651685393258,
+    "ci95": [
+     60.6,
+     79.2
+    ]
+   }
+  },
+  "exp6/D_template/scams_only/en_fpr": {
+   "MuRIL": {
+    "flagged": 8,
+    "n": 942,
+    "rate": 0.008492569002123142,
+    "ci95": [
+     0.4,
+     1.7
+    ]
+   },
+   "SVM (word)": {
+    "flagged": 10,
+    "n": 942,
+    "rate": 0.010615711252653927,
+    "ci95": [
+     0.6,
+     1.9
+    ]
+   }
+  },
+  "exp6/D_template/scams_only/ta_fpr": {
+   "MuRIL": {
+    "flagged": 336,
+    "n": 912,
+    "rate": 0.3684210526315789,
+    "ci95": [
+     33.8,
+     40.0
+    ]
+   },
+   "SVM (word)": {
+    "flagged": 291,
+    "n": 912,
+    "rate": 0.3190789473684211,
+    "ci95": [
+     29.0,
+     35.0
+    ]
+   }
+  },
+  "exp6/D_template/scams_only/recall": {
+   "MuRIL": {
+    "flagged": 89,
+    "n": 89,
+    "rate": 1.0,
+    "ci95": [
+     95.9,
+     100.0
+    ]
+   },
+   "SVM (word)": {
+    "flagged": 85,
+    "n": 89,
+    "rate": 0.9550561797752809,
+    "ci95": [
+     89.0,
+     98.2
+    ]
+   }
+  },
+  "exp6/D_template/with_benign/en_fpr": {
+   "MuRIL": {
+    "flagged": 5,
+    "n": 942,
+    "rate": 0.005307855626326964,
+    "ci95": [
+     0.2,
+     1.2
+    ]
+   },
+   "SVM (word)": {
+    "flagged": 9,
+    "n": 942,
+    "rate": 0.009554140127388535,
+    "ci95": [
+     0.5,
+     1.8
+    ]
+   }
+  },
+  "exp6/D_template/with_benign/ta_fpr": {
+   "MuRIL": {
+    "flagged": 5,
+    "n": 912,
+    "rate": 0.005482456140350877,
+    "ci95": [
+     0.2,
+     1.3
+    ]
+   },
+   "SVM (word)": {
+    "flagged": 2,
+    "n": 912,
+    "rate": 0.0021929824561403508,
+    "ci95": [
+     0.1,
+     0.8
+    ]
+   }
+  },
+  "exp6/D_template/with_benign/recall": {
+   "MuRIL": {
+    "flagged": 88,
+    "n": 89,
+    "rate": 0.9887640449438202,
+    "ci95": [
+     93.9,
+     99.8
+    ]
+   },
+   "SVM (word)": {
+    "flagged": 86,
+    "n": 89,
+    "rate": 0.9662921348314607,
+    "ci95": [
+     90.6,
+     98.8
+    ]
+   }
+  }
+ },
+ "runtime_minutes": 0.0
+}

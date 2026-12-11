@@ -1,0 +1,1495 @@
+Model google/muril-base-cased on mps
+  Experiment 1, fold 1/5
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 66311.79it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: google/muril-base-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    fold 1 epoch 1/3 step 50/777 loss 0.6861 (34s)
+    fold 1 epoch 1/3 step 100/777 loss 0.5654 (68s)
+    fold 1 epoch 1/3 step 150/777 loss 0.3710 (103s)
+    fold 1 epoch 1/3 step 200/777 loss 0.2695 (139s)
+    fold 1 epoch 1/3 step 250/777 loss 0.2739 (179s)
+    fold 1 epoch 2/3 step 300/777 loss 0.1285 (219s)
+    fold 1 epoch 2/3 step 350/777 loss 0.1025 (259s)
+    fold 1 epoch 2/3 step 400/777 loss 0.1527 (301s)
+    fold 1 epoch 2/3 step 450/777 loss 0.0655 (352s)
+    fold 1 epoch 2/3 step 500/777 loss 0.0573 (413s)
+    fold 1 epoch 3/3 step 550/777 loss 0.0523 (490s)
+    fold 1 epoch 3/3 step 600/777 loss 0.0460 (556s)
+    fold 1 epoch 3/3 step 650/777 loss 0.0442 (610s)
+    fold 1 epoch 3/3 step 700/777 loss 0.0382 (691s)
+    fold 1 epoch 3/3 step 750/777 loss 0.0405 (764s)
+    fold 1 epoch 3/3 step 777/777 loss 0.0382 (812s)
+  Experiment 1, fold 2/5
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 37568.82it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: google/muril-base-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+    fold 2 epoch 1/3 step 50/777 loss 0.6833 (34s)
+    fold 2 epoch 1/3 step 100/777 loss 0.5443 (69s)
+    fold 2 epoch 1/3 step 150/777 loss 0.5809 (109s)
+    fold 2 epoch 1/3 step 200/777 loss 0.5531 (159s)
+    fold 2 epoch 1/3 step 250/777 loss 0.1811 (230s)
+    fold 2 epoch 2/3 step 300/777 loss 0.1162 (321s)
+    fold 2 epoch 2/3 step 350/777 loss 0.0981 (406s)
+    fold 2 epoch 2/3 step 400/777 loss 0.0716 (485s)
+    fold 2 epoch 2/3 step 450/777 loss 0.1431 (575s)
+    fold 2 epoch 2/3 step 500/777 loss 0.0760 (664s)
+    fold 2 epoch 3/3 step 550/777 loss 0.0498 (755s)
+    fold 2 epoch 3/3 step 600/777 loss 0.0452 (859s)
+    fold 2 epoch 3/3 step 650/777 loss 0.0416 (963s)
+    fold 2 epoch 3/3 step 700/777 loss 0.0425 (1053s)
+    fold 2 epoch 3/3 step 750/777 loss 0.0384 (1144s)
+    fold 2 epoch 3/3 step 777/777 loss 0.0354 (1200s)
+  Experiment 1, fold 3/5
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 38883.19it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: google/muril-base-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+    fold 3 epoch 1/3 step 50/777 loss 0.6905 (36s)
+    fold 3 epoch 1/3 step 100/777 loss 0.5498 (72s)
+    fold 3 epoch 1/3 step 150/777 loss 0.3819 (107s)
+    fold 3 epoch 1/3 step 200/777 loss 0.2709 (143s)
+    fold 3 epoch 1/3 step 250/777 loss 0.1853 (178s)
+    fold 3 epoch 2/3 step 300/777 loss 0.1250 (221s)
+    fold 3 epoch 2/3 step 350/777 loss 0.0836 (265s)
+    fold 3 epoch 2/3 step 400/777 loss 0.0757 (323s)
+    fold 3 epoch 2/3 step 450/777 loss 0.1792 (375s)
+    fold 3 epoch 2/3 step 500/777 loss 0.0580 (460s)
+    fold 3 epoch 3/3 step 550/777 loss 0.0506 (549s)
+    fold 3 epoch 3/3 step 600/777 loss 0.0450 (649s)
+    fold 3 epoch 3/3 step 650/777 loss 0.0387 (738s)
+    fold 3 epoch 3/3 step 700/777 loss 1.0608 (835s)
+    fold 3 epoch 3/3 step 750/777 loss 0.0374 (934s)
+    fold 3 epoch 3/3 step 777/777 loss 0.0372 (995s)
+  Experiment 1, fold 4/5
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 35549.49it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: google/muril-base-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+    fold 4 epoch 1/3 step 50/777 loss 0.6838 (33s)
+    fold 4 epoch 1/3 step 100/777 loss 0.5424 (66s)
+    fold 4 epoch 1/3 step 150/777 loss 0.4210 (100s)
+    fold 4 epoch 1/3 step 200/777 loss 0.2593 (145s)
+    fold 4 epoch 1/3 step 250/777 loss 0.1771 (214s)
+    fold 4 epoch 2/3 step 300/777 loss 0.1341 (308s)
+    fold 4 epoch 2/3 step 350/777 loss 0.0923 (508s)
+    fold 4 epoch 2/3 step 400/777 loss 0.0723 (652s)
+    fold 4 epoch 2/3 step 450/777 loss 0.0734 (821s)
+    fold 4 epoch 2/3 step 500/777 loss 0.1272 (1028s)
+    fold 4 epoch 3/3 step 550/777 loss 0.0499 (1265s)
+    fold 4 epoch 3/3 step 600/777 loss 0.0469 (1475s)
+    fold 4 epoch 3/3 step 650/777 loss 0.0428 (1661s)
+    fold 4 epoch 3/3 step 700/777 loss 0.0406 (1862s)
+    fold 4 epoch 3/3 step 750/777 loss 0.0402 (2075s)
+    fold 4 epoch 3/3 step 777/777 loss 0.0378 (2178s)
+  Experiment 1, fold 5/5
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 38440.86it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: google/muril-base-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+    fold 5 epoch 1/3 step 50/777 loss 0.6831 (49s)
+    fold 5 epoch 1/3 step 100/777 loss 0.5453 (100s)
+    fold 5 epoch 1/3 step 150/777 loss 0.3893 (150s)
+    fold 5 epoch 1/3 step 200/777 loss 0.3104 (200s)
+    fold 5 epoch 1/3 step 250/777 loss 0.1856 (247s)
+    fold 5 epoch 2/3 step 300/777 loss 0.1289 (290s)
+    fold 5 epoch 2/3 step 350/777 loss 0.1067 (347s)
+    fold 5 epoch 2/3 step 400/777 loss 0.0800 (414s)
+    fold 5 epoch 2/3 step 450/777 loss 0.1392 (475s)
+    fold 5 epoch 2/3 step 500/777 loss 0.8133 (573s)
+    fold 5 epoch 3/3 step 550/777 loss 0.0508 (676s)
+    fold 5 epoch 3/3 step 600/777 loss 0.0582 (824s)
+    fold 5 epoch 3/3 step 650/777 loss 0.0420 (1002s)
+    fold 5 epoch 3/3 step 700/777 loss 0.0364 (1163s)
+    fold 5 epoch 3/3 step 750/777 loss 0.0363 (1349s)
+    fold 5 epoch 3/3 step 777/777 loss 0.0383 (1455s)
+  Experiment 2: train on all UCI
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 42820.98it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: google/muril-base-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+    exp2 epoch 1/3 step 50/972 loss 0.6873 (52s)
+    exp2 epoch 1/3 step 100/972 loss 0.5981 (101s)
+    exp2 epoch 1/3 step 150/972 loss 0.4070 (150s)
+    exp2 epoch 1/3 step 200/972 loss 0.2432 (197s)
+    exp2 epoch 1/3 step 250/972 loss 0.1812 (242s)
+    exp2 epoch 1/3 step 300/972 loss 0.1259 (292s)
+    exp2 epoch 2/3 step 350/972 loss 0.0938 (355s)
+    exp2 epoch 2/3 step 400/972 loss 0.0722 (424s)
+    exp2 epoch 2/3 step 450/972 loss 0.0590 (513s)
+    exp2 epoch 2/3 step 500/972 loss 0.0501 (604s)
+    exp2 epoch 2/3 step 550/972 loss 0.0421 (738s)
+    exp2 epoch 2/3 step 600/972 loss 0.0372 (887s)
+    exp2 epoch 3/3 step 650/972 loss 0.0325 (1008s)
+    exp2 epoch 3/3 step 700/972 loss 0.0301 (1088s)
+    exp2 epoch 3/3 step 750/972 loss 0.0269 (1192s)
+    exp2 epoch 3/3 step 800/972 loss 0.7840 (1326s)
+    exp2 epoch 3/3 step 850/972 loss 0.0245 (1447s)
+    exp2 epoch 3/3 step 900/972 loss 0.0239 (1571s)
+    exp2 epoch 3/3 step 950/972 loss 0.0236 (1685s)
+    exp2 epoch 3/3 step 972/972 loss 0.0217 (1740s)
+  Experiment 3: hold out A_seed
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 31147.76it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: google/muril-base-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+    exp3 A_seed epoch 1/3 step 50/1083 loss 0.6858 (47s)
+    exp3 A_seed epoch 1/3 step 100/1083 loss 0.5901 (92s)
+    exp3 A_seed epoch 1/3 step 150/1083 loss 0.6187 (142s)
+    exp3 A_seed epoch 1/3 step 200/1083 loss 0.4742 (205s)
+    exp3 A_seed epoch 1/3 step 250/1083 loss 0.2441 (273s)
+    exp3 A_seed epoch 1/3 step 300/1083 loss 0.3834 (349s)
+    exp3 A_seed epoch 1/3 step 350/1083 loss 0.0957 (437s)
+    exp3 A_seed epoch 2/3 step 400/1083 loss 0.0695 (546s)
+    exp3 A_seed epoch 2/3 step 450/1083 loss 0.2179 (693s)
+    exp3 A_seed epoch 2/3 step 500/1083 loss 0.0386 (790s)
+    exp3 A_seed epoch 2/3 step 550/1083 loss 0.4453 (885s)
+    exp3 A_seed epoch 2/3 step 600/1083 loss 0.0307 (990s)
+    exp3 A_seed epoch 2/3 step 650/1083 loss 0.0776 (1085s)
+    exp3 A_seed epoch 2/3 step 700/1083 loss 0.0229 (1193s)
+    exp3 A_seed epoch 3/3 step 750/1083 loss 0.0198 (1282s)
+    exp3 A_seed epoch 3/3 step 800/1083 loss 0.0193 (1373s)
+    exp3 A_seed epoch 3/3 step 850/1083 loss 0.0174 (1503s)
+    exp3 A_seed epoch 3/3 step 900/1083 loss 0.0169 (1643s)
+    exp3 A_seed epoch 3/3 step 950/1083 loss 0.0157 (1755s)
+    exp3 A_seed epoch 3/3 step 1000/1083 loss 0.0164 (1872s)
+    exp3 A_seed epoch 3/3 step 1050/1083 loss 0.0150 (1980s)
+    exp3 A_seed epoch 3/3 step 1083/1083 loss 0.5836 (2055s)
+  Experiment 3: hold out B_callscript
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 45580.30it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: google/muril-base-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+    exp3 B_callscript epoch 1/3 step 50/1074 loss 0.6915 (33s)
+    exp3 B_callscript epoch 1/3 step 100/1074 loss 0.6127 (70s)
+    exp3 B_callscript epoch 1/3 step 150/1074 loss 0.3868 (117s)
+    exp3 B_callscript epoch 1/3 step 200/1074 loss 0.2534 (161s)
+    exp3 B_callscript epoch 1/3 step 250/1074 loss 0.1535 (214s)
+    exp3 B_callscript epoch 1/3 step 300/1074 loss 0.1124 (261s)
+    exp3 B_callscript epoch 1/3 step 350/1074 loss 0.5727 (341s)
+    exp3 B_callscript epoch 2/3 step 400/1074 loss 0.0613 (457s)
+    exp3 B_callscript epoch 2/3 step 450/1074 loss 0.0463 (530s)
+    exp3 B_callscript epoch 2/3 step 500/1074 loss 0.1583 (619s)
+    exp3 B_callscript epoch 2/3 step 550/1074 loss 0.6394 (719s)
+    exp3 B_callscript epoch 2/3 step 600/1074 loss 0.0264 (828s)
+    exp3 B_callscript epoch 2/3 step 650/1074 loss 0.0249 (962s)
+    exp3 B_callscript epoch 2/3 step 700/1074 loss 0.0215 (1074s)
+    exp3 B_callscript epoch 3/3 step 750/1074 loss 0.0197 (1187s)
+    exp3 B_callscript epoch 3/3 step 800/1074 loss 0.0177 (1292s)
+    exp3 B_callscript epoch 3/3 step 850/1074 loss 0.0163 (1414s)
+    exp3 B_callscript epoch 3/3 step 900/1074 loss 0.5516 (1515s)
+    exp3 B_callscript epoch 3/3 step 950/1074 loss 0.6439 (1638s)
+    exp3 B_callscript epoch 3/3 step 1000/1074 loss 0.0159 (1781s)
+    exp3 B_callscript epoch 3/3 step 1050/1074 loss 0.0389 (1913s)
+    exp3 B_callscript epoch 3/3 step 1074/1074 loss 0.0145 (1990s)
+  Experiment 3: hold out D_template
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 40226.83it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: google/muril-base-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+    exp3 D_template epoch 1/3 step 50/1074 loss 0.6914 (47s)
+    exp3 D_template epoch 1/3 step 100/1074 loss 0.6319 (94s)
+    exp3 D_template epoch 1/3 step 150/1074 loss 0.4469 (142s)
+    exp3 D_template epoch 1/3 step 200/1074 loss 0.4675 (188s)
+    exp3 D_template epoch 1/3 step 250/1074 loss 0.2161 (235s)
+    exp3 D_template epoch 1/3 step 300/1074 loss 0.1193 (278s)
+    exp3 D_template epoch 1/3 step 350/1074 loss 0.4063 (332s)
+    exp3 D_template epoch 2/3 step 400/1074 loss 0.0606 (411s)
+    exp3 D_template epoch 2/3 step 450/1074 loss 0.0463 (492s)
+    exp3 D_template epoch 2/3 step 500/1074 loss 0.2869 (582s)
+    exp3 D_template epoch 2/3 step 550/1074 loss 0.5858 (671s)
+    exp3 D_template epoch 2/3 step 600/1074 loss 0.0320 (796s)
+    exp3 D_template epoch 2/3 step 650/1074 loss 0.0285 (948s)
+    exp3 D_template epoch 2/3 step 700/1074 loss 0.0269 (1105s)
+    exp3 D_template epoch 3/3 step 750/1074 loss 0.0223 (1253s)
+    exp3 D_template epoch 3/3 step 800/1074 loss 0.0203 (1408s)
+    exp3 D_template epoch 3/3 step 850/1074 loss 0.0180 (1531s)
+    exp3 D_template epoch 3/3 step 900/1074 loss 1.0083 (1637s)
+    exp3 D_template epoch 3/3 step 950/1074 loss 0.6208 (1755s)
+    exp3 D_template epoch 3/3 step 1000/1074 loss 0.0186 (1877s)
+    exp3 D_template epoch 3/3 step 1050/1074 loss 0.0167 (1997s)
+    exp3 D_template epoch 3/3 step 1074/1074 loss 0.0170 (2054s)
+  Experiments 4-6, block 1: 912 Tanglish ham, 942 English ham
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 42840.76it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: google/muril-base-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+    exp4 block 1 epoch 1/3 step 50/795 loss 0.6896 (47s)
+    exp4 block 1 epoch 1/3 step 100/795 loss 0.5298 (89s)
+    exp4 block 1 epoch 1/3 step 150/795 loss 0.3784 (136s)
+    exp4 block 1 epoch 1/3 step 200/795 loss 0.6612 (182s)
+    exp4 block 1 epoch 1/3 step 250/795 loss 0.1742 (231s)
+    exp4 block 1 epoch 2/3 step 300/795 loss 0.1325 (282s)
+    exp4 block 1 epoch 2/3 step 350/795 loss 0.0991 (341s)
+    exp4 block 1 epoch 2/3 step 400/795 loss 0.0819 (411s)
+    exp4 block 1 epoch 2/3 step 450/795 loss 0.0679 (481s)
+    exp4 block 1 epoch 2/3 step 500/795 loss 0.1527 (589s)
+    exp4 block 1 epoch 3/3 step 550/795 loss 0.0523 (696s)
+    exp4 block 1 epoch 3/3 step 600/795 loss 0.0489 (801s)
+    exp4 block 1 epoch 3/3 step 650/795 loss 0.0456 (902s)
+    exp4 block 1 epoch 3/3 step 700/795 loss 0.0428 (1011s)
+    exp4 block 1 epoch 3/3 step 750/795 loss 0.0406 (1111s)
+    exp4 block 1 epoch 3/3 step 795/795 loss 0.0425 (1235s)
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 36534.47it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: google/muril-base-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+    exp5 block 1 epoch 1/3 step 50/915 loss 0.6737 (50s)
+    exp5 block 1 epoch 1/3 step 100/915 loss 0.6015 (98s)
+    exp5 block 1 epoch 1/3 step 150/915 loss 0.3874 (148s)
+    exp5 block 1 epoch 1/3 step 200/915 loss 0.2296 (194s)
+    exp5 block 1 epoch 1/3 step 250/915 loss 0.3141 (239s)
+    exp5 block 1 epoch 1/3 step 300/915 loss 0.1092 (307s)
+    exp5 block 1 epoch 2/3 step 350/915 loss 0.0780 (406s)
+    exp5 block 1 epoch 2/3 step 400/915 loss 0.3120 (514s)
+    exp5 block 1 epoch 2/3 step 450/915 loss 0.0500 (631s)
+    exp5 block 1 epoch 2/3 step 500/915 loss 0.0418 (734s)
+    exp5 block 1 epoch 2/3 step 550/915 loss 0.4253 (862s)
+    exp5 block 1 epoch 2/3 step 600/915 loss 0.0321 (1028s)
+    exp5 block 1 epoch 3/3 step 650/915 loss 0.0288 (1172s)
+    exp5 block 1 epoch 3/3 step 700/915 loss 0.0260 (1324s)
+    exp5 block 1 epoch 3/3 step 750/915 loss 0.0247 (1460s)
+    exp5 block 1 epoch 3/3 step 800/915 loss 0.0232 (1632s)
+    exp5 block 1 epoch 3/3 step 850/915 loss 0.0229 (1799s)
+    exp5 block 1 epoch 3/3 step 900/915 loss 0.0223 (1987s)
+    exp5 block 1 epoch 3/3 step 915/915 loss 0.0216 (2025s)
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 34345.59it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: google/muril-base-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+    exp6/A_seed/scams_only block 1 epoch 1/3 step 50/906 loss 0.6784 (50s)
+    exp6/A_seed/scams_only block 1 epoch 1/3 step 100/906 loss 0.6101 (94s)
+    exp6/A_seed/scams_only block 1 epoch 1/3 step 150/906 loss 0.4430 (138s)
+    exp6/A_seed/scams_only block 1 epoch 1/3 step 200/906 loss 0.2869 (195s)
+    exp6/A_seed/scams_only block 1 epoch 1/3 step 250/906 loss 0.1509 (280s)
+    exp6/A_seed/scams_only block 1 epoch 1/3 step 300/906 loss 0.1866 (372s)
+    exp6/A_seed/scams_only block 1 epoch 2/3 step 350/906 loss 0.3122 (476s)
+    exp6/A_seed/scams_only block 1 epoch 2/3 step 400/906 loss 0.0607 (589s)
+    exp6/A_seed/scams_only block 1 epoch 2/3 step 450/906 loss 0.0497 (692s)
+    exp6/A_seed/scams_only block 1 epoch 2/3 step 500/906 loss 0.0421 (786s)
+    exp6/A_seed/scams_only block 1 epoch 2/3 step 550/906 loss 0.0353 (889s)
+    exp6/A_seed/scams_only block 1 epoch 2/3 step 600/906 loss 0.0311 (1000s)
+    exp6/A_seed/scams_only block 1 epoch 3/3 step 650/906 loss 0.0285 (1161s)
+    exp6/A_seed/scams_only block 1 epoch 3/3 step 700/906 loss 0.0257 (1283s)
+    exp6/A_seed/scams_only block 1 epoch 3/3 step 750/906 loss 0.0254 (1412s)
+    exp6/A_seed/scams_only block 1 epoch 3/3 step 800/906 loss 0.0263 (1575s)
+    exp6/A_seed/scams_only block 1 epoch 3/3 step 850/906 loss 0.0234 (1829s)
+    exp6/A_seed/scams_only block 1 epoch 3/3 step 900/906 loss 0.0232 (2048s)
+    exp6/A_seed/scams_only block 1 epoch 3/3 step 906/906 loss 0.6209 (2071s)
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 42304.43it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: google/muril-base-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+    exp6/A_seed/with_benign block 1 epoch 1/3 step 50/1599 loss 0.6939 (114s)
+    exp6/A_seed/with_benign block 1 epoch 1/3 step 100/1599 loss 0.6455 (268s)
+    exp6/A_seed/with_benign block 1 epoch 1/3 step 150/1599 loss 0.5364 (454s)
+    exp6/A_seed/with_benign block 1 epoch 1/3 step 200/1599 loss 0.3154 (645s)
+Model google/muril-base-cased on mps
+  Experiment 1, fold 1/5
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 40679.72it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: google/muril-base-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+    fold 1 epoch 1/3 step 50/777 loss 0.6861 (35s)
+    fold 1 epoch 1/3 step 100/777 loss 0.5653 (83s)
+    fold 1 epoch 1/3 step 150/777 loss 0.3628 (138s)
+    fold 1 epoch 1/3 step 200/777 loss 0.2735 (269s)
+    fold 1 epoch 1/3 step 250/777 loss 0.2710 (423s)
+    fold 1 epoch 2/3 step 300/777 loss 0.1267 (540s)
+    fold 1 epoch 2/3 step 350/777 loss 0.1003 (683s)
+    fold 1 epoch 2/3 step 400/777 loss 0.5565 (860s)
+    fold 1 epoch 2/3 step 450/777 loss 0.0614 (1055s)
+    fold 1 epoch 2/3 step 500/777 loss 0.0541 (1329s)
+    fold 1 epoch 3/3 step 550/777 loss 0.0502 (1589s)
+    fold 1 epoch 3/3 step 600/777 loss 0.0438 (1736s)
+    fold 1 epoch 3/3 step 650/777 loss 0.0433 (1992s)
+    fold 1 epoch 3/3 step 700/777 loss 0.0362 (2226s)
+    fold 1 epoch 3/3 step 750/777 loss 0.0396 (2427s)
+    fold 1 epoch 3/3 step 777/777 loss 0.0363 (2574s)
+  Experiment 1, fold 2/5
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 25379.83it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: google/muril-base-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+Model google/muril-base-cased on mps
+Resuming: 1 finished training run(s) found in muril_progress.json
+  Experiment 1, fold 1/5: already done, skipping
+  Experiment 1, fold 2/5
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 56263.33it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: google/muril-base-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+    fold 2 epoch 1/3 step 50/777 loss 0.6833 (34s)
+    fold 2 epoch 1/3 step 100/777 loss 0.5411 (72s)
+    fold 2 epoch 1/3 step 150/777 loss 0.5822 (137s)
+    fold 2 epoch 1/3 step 200/777 loss 0.5321 (261s)
+    fold 2 epoch 1/3 step 250/777 loss 0.1852 (346s)
+    fold 2 epoch 2/3 step 300/777 loss 0.1192 (444s)
+    fold 2 epoch 2/3 step 350/777 loss 0.1000 (595s)
+    fold 2 epoch 2/3 step 400/777 loss 0.0745 (927s)
+    fold 2 epoch 2/3 step 450/777 loss 0.1436 (1229s)
+    fold 2 epoch 2/3 step 500/777 loss 0.0508 (1469s)
+    fold 2 epoch 3/3 step 550/777 loss 0.5965 (1781s)
+    fold 2 epoch 3/3 step 600/777 loss 0.0453 (2189s)
+    fold 2 epoch 3/3 step 650/777 loss 0.0418 (2572s)
+    fold 2 epoch 3/3 step 700/777 loss 0.0453 (3061s)
+    fold 2 epoch 3/3 step 750/777 loss 0.0386 (3457s)
+    fold 2 epoch 3/3 step 777/777 loss 0.0364 (3598s)
+  Experiment 1, fold 3/5
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 35828.75it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: google/muril-base-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+    fold 3 epoch 1/3 step 50/777 loss 0.6905 (53s)
+Model google/muril-base-cased on mps
+Resuming: 2 finished training run(s) found in muril_progress.json
+  Experiment 1, fold 1/5: already done, skipping
+  Experiment 1, fold 2/5: already done, skipping
+  Experiment 1, fold 3/5
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 58388.70it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: google/muril-base-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+    fold 3 epoch 1/3 step 50/777 loss 0.6905 (34s)
+    fold 3 epoch 1/3 step 100/777 loss 0.5497 (67s)
+    fold 3 epoch 1/3 step 150/777 loss 0.3800 (100s)
+    fold 3 epoch 1/3 step 200/777 loss 0.2776 (133s)
+    fold 3 epoch 1/3 step 250/777 loss 0.1870 (168s)
+    fold 3 epoch 2/3 step 300/777 loss 0.1281 (213s)
+    fold 3 epoch 2/3 step 350/777 loss 0.0841 (256s)
+    fold 3 epoch 2/3 step 400/777 loss 0.0740 (323s)
+    fold 3 epoch 2/3 step 450/777 loss 0.0632 (405s)
+    fold 3 epoch 2/3 step 500/777 loss 0.0569 (516s)
+    fold 3 epoch 3/3 step 550/777 loss 0.0489 (632s)
+    fold 3 epoch 3/3 step 600/777 loss 0.0432 (763s)
+    fold 3 epoch 3/3 step 650/777 loss 0.0372 (862s)
+    fold 3 epoch 3/3 step 700/777 loss 1.0712 (990s)
+    fold 3 epoch 3/3 step 750/777 loss 0.0359 (1119s)
+    fold 3 epoch 3/3 step 777/777 loss 0.0359 (1193s)
+  Experiment 1, fold 4/5
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 35092.14it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: google/muril-base-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+    fold 4 epoch 1/3 step 50/777 loss 0.6838 (46s)
+    fold 4 epoch 1/3 step 100/777 loss 0.5423 (87s)
+    fold 4 epoch 1/3 step 150/777 loss 0.4061 (159s)
+    fold 4 epoch 1/3 step 200/777 loss 0.2624 (261s)
+    fold 4 epoch 1/3 step 250/777 loss 0.1812 (378s)
+    fold 4 epoch 2/3 step 300/777 loss 0.1384 (507s)
+    fold 4 epoch 2/3 step 350/777 loss 0.0952 (643s)
+    fold 4 epoch 2/3 step 400/777 loss 0.0743 (741s)
+    fold 4 epoch 2/3 step 450/777 loss 0.1763 (938s)
+    fold 4 epoch 2/3 step 500/777 loss 0.1515 (1092s)
+    fold 4 epoch 3/3 step 550/777 loss 0.7147 (1323s)
+    fold 4 epoch 3/3 step 600/777 loss 0.0464 (1538s)
+    fold 4 epoch 3/3 step 650/777 loss 0.0419 (1726s)
+    fold 4 epoch 3/3 step 700/777 loss 0.0394 (2004s)
+    fold 4 epoch 3/3 step 750/777 loss 0.6128 (2202s)
+    fold 4 epoch 3/3 step 777/777 loss 0.0367 (2293s)
+  Experiment 1, fold 5/5
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 30238.25it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: google/muril-base-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+    fold 5 epoch 1/3 step 50/777 loss 0.6831 (42s)
+    fold 5 epoch 1/3 step 100/777 loss 0.5453 (82s)
+    fold 5 epoch 1/3 step 150/777 loss 0.3875 (121s)
+    fold 5 epoch 1/3 step 200/777 loss 0.2778 (165s)
+    fold 5 epoch 1/3 step 250/777 loss 0.1836 (226s)
+    fold 5 epoch 2/3 step 300/777 loss 0.1290 (289s)
+    fold 5 epoch 2/3 step 350/777 loss 0.1097 (374s)
+    fold 5 epoch 2/3 step 400/777 loss 0.5262 (487s)
+    fold 5 epoch 2/3 step 450/777 loss 0.4306 (598s)
+    fold 5 epoch 2/3 step 500/777 loss 0.7194 (701s)
+    fold 5 epoch 3/3 step 550/777 loss 0.0560 (829s)
+    fold 5 epoch 3/3 step 600/777 loss 0.2056 (970s)
+    fold 5 epoch 3/3 step 650/777 loss 0.0497 (1145s)
+    fold 5 epoch 3/3 step 700/777 loss 0.0508 (1300s)
+    fold 5 epoch 3/3 step 750/777 loss 0.0506 (1475s)
+    fold 5 epoch 3/3 step 777/777 loss 0.0453 (1536s)
+
+Done in 84.7 min.
+
+# MuRIL results (generated by src/muril_experiments.py)
+
+Model: google/muril-base-cased | epochs 3 | lr 2e-05 | batch 16 | max length 128 | seed 42 | device mps
+
+## Experiment 1: paired English and Tanglish versions (CV folds run: 5)
+
+| Model | UCI F1 | UCI ham FPR | Recall, English | Recall, Tanglish | Change (points) |
+|---|---|---|---|---|---|
+| MuRIL | 0.962 | 0.46% | 98.3% | 90.4% | -7.9 |
+| SVM (word), for comparison | 0.938 | 0.73% | 94.0% | 94.5% | +0.5 |
+
+
+Model google/muril-base-cased on mps
+Resuming: 5 finished training run(s) found in muril_progress.json
+  Experiment 2: train on all UCI
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 47526.85it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: google/muril-base-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+    exp2 epoch 1/3 step 50/972 loss 0.6873 (33s)
+    exp2 epoch 1/3 step 100/972 loss 0.5981 (66s)
+    exp2 epoch 1/3 step 150/972 loss 0.4061 (101s)
+    exp2 epoch 1/3 step 200/972 loss 0.2403 (150s)
+    exp2 epoch 1/3 step 250/972 loss 0.1767 (244s)
+    exp2 epoch 1/3 step 300/972 loss 0.1247 (325s)
+    exp2 epoch 2/3 step 350/972 loss 0.0957 (427s)
+    exp2 epoch 2/3 step 400/972 loss 0.0774 (568s)
+    exp2 epoch 2/3 step 450/972 loss 0.0640 (702s)
+    exp2 epoch 2/3 step 500/972 loss 0.0526 (809s)
+    exp2 epoch 2/3 step 550/972 loss 0.0454 (946s)
+    exp2 epoch 2/3 step 600/972 loss 0.0405 (1091s)
+    exp2 epoch 3/3 step 650/972 loss 0.0353 (1322s)
+    exp2 epoch 3/3 step 700/972 loss 0.0324 (1524s)
+    exp2 epoch 3/3 step 750/972 loss 0.0297 (1748s)
+    exp2 epoch 3/3 step 800/972 loss 0.7257 (1997s)
+    exp2 epoch 3/3 step 850/972 loss 0.0268 (2213s)
+    exp2 epoch 3/3 step 900/972 loss 0.0261 (2406s)
+    exp2 epoch 3/3 step 950/972 loss 0.0261 (2623s)
+    exp2 epoch 3/3 step 972/972 loss 0.0239 (2695s)
+
+Done in 45.1 min.
+
+# MuRIL results (generated by src/muril_experiments.py)
+
+Model: google/muril-base-cased | epochs 3 | lr 2e-05 | batch 16 | max length 128 | seed 42 | device mps
+
+## Experiment 2: Indian-pattern Tanglish scams, trained on UCI only (95% Wilson interval)
+
+| Model | A. Seed | B. Call scripts | D. Templates | All |
+|---|---|---|---|---|
+| MuRIL | 14.3% [6.3-29.4] (5/35) | 7.9% [3.9-15.4] (7/89) | 64.0% [53.7-73.2] (57/89) | 32.4% [26.5-38.9] (69/213) |
+| SVM (word), for comparison | 17.1% [8.1-32.7] (6/35) | 7.9% [3.9-15.4] (7/89) | 40.4% [30.9-50.8] (36/89) | 23.0% [17.9-29.1] (49/213) |
+
+Recall by scam type (groups A and B):
+
+| Scam type | Messages | MuRIL |
+|---|---|---|
+| KYC / bank account | 58 | 0.0% |
+| Other | 25 | 12.0% |
+| Prize / lottery | 14 | 28.6% |
+| Government / police | 9 | 11.1% |
+| UPI / payment | 6 | 16.7% |
+| Electricity | 5 | 20.0% |
+| Courier / parcel | 4 | 0.0% |
+| Job / task | 3 | 66.7% |
+
+Benign probes ['TX100', 'TX118', 'TX119', 'TX136']: scam probability [0.021, 0.021, 0.021, 0.021] (flagged 0 of 4)
+
+
+Model google/muril-base-cased on mps
+Resuming: 6 finished training run(s) found in muril_progress.json
+  Experiment 3: hold out A_seed
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 52023.59it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: google/muril-base-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+    exp3 A_seed epoch 1/3 step 50/1083 loss 0.6858 (35s)
+    exp3 A_seed epoch 1/3 step 100/1083 loss 0.5892 (71s)
+    exp3 A_seed epoch 1/3 step 150/1083 loss 0.5074 (107s)
+    exp3 A_seed epoch 1/3 step 200/1083 loss 0.2602 (142s)
+    exp3 A_seed epoch 1/3 step 250/1083 loss 0.1664 (178s)
+    exp3 A_seed epoch 1/3 step 300/1083 loss 0.4024 (214s)
+    exp3 A_seed epoch 1/3 step 350/1083 loss 0.0798 (251s)
+    exp3 A_seed epoch 2/3 step 400/1083 loss 0.1927 (295s)
+    exp3 A_seed epoch 2/3 step 450/1083 loss 0.0550 (368s)
+    exp3 A_seed epoch 2/3 step 500/1083 loss 0.0385 (428s)
+    exp3 A_seed epoch 2/3 step 550/1083 loss 0.4569 (513s)
+    exp3 A_seed epoch 2/3 step 600/1083 loss 0.0279 (656s)
+    exp3 A_seed epoch 2/3 step 650/1083 loss 0.4980 (778s)
+    exp3 A_seed epoch 2/3 step 700/1083 loss 0.0230 (952s)
+    exp3 A_seed epoch 3/3 step 750/1083 loss 0.0205 (1127s)
+    exp3 A_seed epoch 3/3 step 800/1083 loss 0.0193 (1308s)
+    exp3 A_seed epoch 3/3 step 850/1083 loss 0.0194 (1474s)
+    exp3 A_seed epoch 3/3 step 900/1083 loss 0.0171 (1634s)
+    exp3 A_seed epoch 3/3 step 950/1083 loss 0.0162 (1859s)
+    exp3 A_seed epoch 3/3 step 1000/1083 loss 0.0156 (1986s)
+    exp3 A_seed epoch 3/3 step 1050/1083 loss 0.0157 (2152s)
+    exp3 A_seed epoch 3/3 step 1083/1083 loss 0.0157 (2277s)
+  Experiment 3: hold out B_callscript
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 35290.96it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: google/muril-base-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+    exp3 B_callscript epoch 1/3 step 50/1074 loss 0.6915 (50s)
+    exp3 B_callscript epoch 1/3 step 100/1074 loss 0.6053 (95s)
+    exp3 B_callscript epoch 1/3 step 150/1074 loss 0.3845 (139s)
+    exp3 B_callscript epoch 1/3 step 200/1074 loss 0.2465 (179s)
+    exp3 B_callscript epoch 1/3 step 250/1074 loss 0.1533 (220s)
+    exp3 B_callscript epoch 1/3 step 300/1074 loss 0.1077 (262s)
+    exp3 B_callscript epoch 1/3 step 350/1074 loss 0.0813 (311s)
+    exp3 B_callscript epoch 2/3 step 400/1074 loss 0.0611 (379s)
+    exp3 B_callscript epoch 2/3 step 450/1074 loss 0.0462 (440s)
+    exp3 B_callscript epoch 2/3 step 500/1074 loss 0.0377 (538s)
+    exp3 B_callscript epoch 2/3 step 550/1074 loss 0.6330 (647s)
+    exp3 B_callscript epoch 2/3 step 600/1074 loss 0.0272 (754s)
+    exp3 B_callscript epoch 2/3 step 650/1074 loss 0.0253 (881s)
+    exp3 B_callscript epoch 2/3 step 700/1074 loss 0.0226 (1006s)
+    exp3 B_callscript epoch 3/3 step 750/1074 loss 0.0204 (1121s)
+    exp3 B_callscript epoch 3/3 step 800/1074 loss 0.0184 (1226s)
+    exp3 B_callscript epoch 3/3 step 850/1074 loss 0.0172 (1331s)
+    exp3 B_callscript epoch 3/3 step 900/1074 loss 0.5446 (1427s)
+    exp3 B_callscript epoch 3/3 step 950/1074 loss 0.6268 (1518s)
+    exp3 B_callscript epoch 3/3 step 1000/1074 loss 0.0168 (1651s)
+    exp3 B_callscript epoch 3/3 step 1050/1074 loss 0.0163 (1805s)
+    exp3 B_callscript epoch 3/3 step 1074/1074 loss 0.0155 (1876s)
+  Experiment 3: hold out D_template
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 37855.07it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: google/muril-base-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+    exp3 D_template epoch 1/3 step 50/1074 loss 0.6914 (51s)
+    exp3 D_template epoch 1/3 step 100/1074 loss 0.6319 (92s)
+    exp3 D_template epoch 1/3 step 150/1074 loss 0.4424 (135s)
+    exp3 D_template epoch 1/3 step 200/1074 loss 0.4752 (177s)
+    exp3 D_template epoch 1/3 step 250/1074 loss 0.2352 (219s)
+    exp3 D_template epoch 1/3 step 300/1074 loss 0.1274 (261s)
+    exp3 D_template epoch 1/3 step 350/1074 loss 0.0941 (304s)
+    exp3 D_template epoch 2/3 step 400/1074 loss 0.0617 (347s)
+    exp3 D_template epoch 2/3 step 450/1074 loss 0.0489 (397s)
+    exp3 D_template epoch 2/3 step 500/1074 loss 0.0420 (447s)
+    exp3 D_template epoch 2/3 step 550/1074 loss 0.5634 (527s)
+    exp3 D_template epoch 2/3 step 600/1074 loss 0.0354 (614s)
+    exp3 D_template epoch 2/3 step 650/1074 loss 0.0304 (694s)
+    exp3 D_template epoch 2/3 step 700/1074 loss 0.0292 (752s)
+    exp3 D_template epoch 3/3 step 750/1074 loss 0.0235 (828s)
+    exp3 D_template epoch 3/3 step 800/1074 loss 0.0214 (891s)
+    exp3 D_template epoch 3/3 step 850/1074 loss 0.0186 (947s)
+    exp3 D_template epoch 3/3 step 900/1074 loss 0.5025 (1043s)
+    exp3 D_template epoch 3/3 step 950/1074 loss 0.5983 (1158s)
+    exp3 D_template epoch 3/3 step 1000/1074 loss 0.0206 (1275s)
+    exp3 D_template epoch 3/3 step 1050/1074 loss 0.0322 (1400s)
+    exp3 D_template epoch 3/3 step 1074/1074 loss 0.0291 (1455s)
+
+Done in 93.7 min.
+
+# MuRIL results (generated by src/muril_experiments.py)
+
+Model: google/muril-base-cased | epochs 3 | lr 2e-05 | batch 16 | max length 128 | seed 42 | device mps
+
+## Experiment 3: Tanglish scams added to training, one group held out
+
+| Held-out group | MuRIL recall | Probes flagged (of 4) | Probe scam probabilities | Benign Tanglish FPR |
+|---|---|---|---|---|
+| A_seed | 100.0% | 2 | [0.986, 0.031, 0.014, 0.987] | not measured |
+| B_callscript | 93.3% | 2 | [0.987, 0.014, 0.014, 0.987] | not measured |
+| D_template | 100.0% | 2 | [0.987, 0.023, 0.02, 0.987] | not measured |
+
+
+Model google/muril-base-cased on mps
+Resuming: 9 finished training run(s) found in muril_progress.json
+  Experiments 4-6, block 1: 912 Tanglish ham, 942 English ham
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 47135.00it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: google/muril-base-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+    exp4 block 1 epoch 1/3 step 50/795 loss 0.6896 (34s)
+    exp4 block 1 epoch 1/3 step 100/795 loss 0.5299 (81s)
+    exp4 block 1 epoch 1/3 step 150/795 loss 0.3726 (145s)
+    exp4 block 1 epoch 1/3 step 200/795 loss 0.2547 (205s)
+    exp4 block 1 epoch 1/3 step 250/795 loss 0.1683 (316s)
+    exp4 block 1 epoch 2/3 step 300/795 loss 0.1905 (408s)
+    exp4 block 1 epoch 2/3 step 350/795 loss 0.4360 (510s)
+    exp4 block 1 epoch 2/3 step 400/795 loss 0.0801 (633s)
+    exp4 block 1 epoch 2/3 step 450/795 loss 0.0639 (728s)
+    exp4 block 1 epoch 2/3 step 500/795 loss 0.1489 (906s)
+    exp4 block 1 epoch 3/3 step 550/795 loss 0.0454 (1093s)
+    exp4 block 1 epoch 3/3 step 600/795 loss 0.0416 (1261s)
+    exp4 block 1 epoch 3/3 step 650/795 loss 0.0381 (1457s)
+    exp4 block 1 epoch 3/3 step 700/795 loss 0.0366 (1666s)
+    exp4 block 1 epoch 3/3 step 750/795 loss 0.0364 (1877s)
+    exp4 block 1 epoch 3/3 step 795/795 loss 0.0350 (2050s)
+
+Done in 34.7 min.
+
+# MuRIL results (generated by src/muril_experiments.py)
+
+Model: google/muril-base-cased | epochs 3 | lr 2e-05 | batch 16 | max length 128 | seed 42 | device mps
+
+## Experiments 4-6: benign Tanglish, block(s) [1] (MuRIL vs word SVM, same data)
+
+| Setting | Model | English ham FPR | Tanglish ham FPR | Held-out recall |
+|---|---|---|---|---|
+| exp4 | MuRIL | 0.7% (7/942) | 0.4% (4/912) | - |
+| exp4 | SVM (word) | 1.3% (12/942) | 4.9% (45/912) | - |
+
+
+Model google/muril-base-cased on mps
+Resuming: 10 finished training run(s) found in muril_progress.json
+  Experiments 4-6, block 1: 912 Tanglish ham, 942 English ham
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 66295.99it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: google/muril-base-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    exp5 block 1 epoch 1/3 step 50/915 loss 0.6737 (36s)
+    exp5 block 1 epoch 1/3 step 100/915 loss 0.6261 (75s)
+    exp5 block 1 epoch 1/3 step 150/915 loss 0.4086 (114s)
+    exp5 block 1 epoch 1/3 step 200/915 loss 0.2422 (152s)
+    exp5 block 1 epoch 1/3 step 250/915 loss 0.2823 (200s)
+    exp5 block 1 epoch 1/3 step 300/915 loss 0.1135 (271s)
+    exp5 block 1 epoch 2/3 step 350/915 loss 0.0776 (409s)
+    exp5 block 1 epoch 2/3 step 400/915 loss 0.0622 (582s)
+    exp5 block 1 epoch 2/3 step 450/915 loss 0.0476 (769s)
+    exp5 block 1 epoch 2/3 step 500/915 loss 0.0396 (947s)
+    exp5 block 1 epoch 2/3 step 550/915 loss 0.0349 (1357s)
+    exp5 block 1 epoch 2/3 step 600/915 loss 0.0303 (1863s)
+    exp5 block 1 epoch 3/3 step 650/915 loss 0.0280 (2251s)
+    exp5 block 1 epoch 3/3 step 700/915 loss 0.0252 (2577s)
+    exp5 block 1 epoch 3/3 step 750/915 loss 0.0243 (2825s)
+    exp5 block 1 epoch 3/3 step 800/915 loss 0.0227 (3229s)
+    exp5 block 1 epoch 3/3 step 850/915 loss 0.0228 (3597s)
+    exp5 block 1 epoch 3/3 step 900/915 loss 0.0220 (4161s)
+    exp5 block 1 epoch 3/3 step 915/915 loss 0.0211 (4300s)
+
+Done in 72.3 min.
+
+# MuRIL results (generated by src/muril_experiments.py)
+
+Model: google/muril-base-cased | epochs 3 | lr 2e-05 | batch 16 | max length 128 | seed 42 | device mps
+
+## Experiments 4-6: benign Tanglish, block(s) [1] (MuRIL vs word SVM, same data)
+
+| Setting | Model | English ham FPR | Tanglish ham FPR | Held-out recall |
+|---|---|---|---|---|
+| exp5 | MuRIL | 0.4% (4/942) | 41.4% (378/912) | - |
+| exp5 | SVM (word) | 1.1% (10/942) | 31.0% (283/912) | - |
+
+
+Model google/muril-base-cased on mps
+Resuming: 11 finished training run(s) found in muril_progress.json
+  Experiments 4-6, block 1: 912 Tanglish ham, 942 English ham
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 49309.77it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: google/muril-base-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+    exp6/A_seed/scams_only block 1 epoch 1/3 step 50/906 loss 0.6784 (35s)
+    exp6/A_seed/scams_only block 1 epoch 1/3 step 100/906 loss 0.6317 (71s)
+    exp6/A_seed/scams_only block 1 epoch 1/3 step 150/906 loss 0.4656 (117s)
+    exp6/A_seed/scams_only block 1 epoch 1/3 step 200/906 loss 0.2350 (218s)
+    exp6/A_seed/scams_only block 1 epoch 1/3 step 250/906 loss 0.2834 (276s)
+    exp6/A_seed/scams_only block 1 epoch 1/3 step 300/906 loss 0.1317 (335s)
+    exp6/A_seed/scams_only block 1 epoch 2/3 step 350/906 loss 0.0877 (415s)
+    exp6/A_seed/scams_only block 1 epoch 2/3 step 400/906 loss 0.0636 (529s)
+    exp6/A_seed/scams_only block 1 epoch 2/3 step 450/906 loss 0.0513 (679s)
+    exp6/A_seed/scams_only block 1 epoch 2/3 step 500/906 loss 0.0431 (807s)
+    exp6/A_seed/scams_only block 1 epoch 2/3 step 550/906 loss 0.0371 (1024s)
+    exp6/A_seed/scams_only block 1 epoch 2/3 step 600/906 loss 0.0328 (1270s)
+    exp6/A_seed/scams_only block 1 epoch 3/3 step 650/906 loss 0.0298 (1474s)
+    exp6/A_seed/scams_only block 1 epoch 3/3 step 700/906 loss 0.0266 (1712s)
+    exp6/A_seed/scams_only block 1 epoch 3/3 step 750/906 loss 0.0262 (1917s)
+    exp6/A_seed/scams_only block 1 epoch 3/3 step 800/906 loss 0.0263 (2158s)
+    exp6/A_seed/scams_only block 1 epoch 3/3 step 850/906 loss 0.0236 (2420s)
+    exp6/A_seed/scams_only block 1 epoch 3/3 step 900/906 loss 0.0234 (2721s)
+    exp6/A_seed/scams_only block 1 epoch 3/3 step 906/906 loss 0.6240 (2787s)
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 33752.54it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: google/muril-base-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+    exp6/A_seed/with_benign block 1 epoch 1/3 step 50/1599 loss 0.6939 (57s)
+    exp6/A_seed/with_benign block 1 epoch 1/3 step 100/1599 loss 0.6460 (107s)
+    exp6/A_seed/with_benign block 1 epoch 1/3 step 150/1599 loss 0.5456 (232s)
+    exp6/A_seed/with_benign block 1 epoch 1/3 step 200/1599 loss 0.3617 (382s)
+    exp6/A_seed/with_benign block 1 epoch 1/3 step 250/1599 loss 0.1997 (560s)
+    exp6/A_seed/with_benign block 1 epoch 1/3 step 300/1599 loss 0.1322 (773s)
+    exp6/A_seed/with_benign block 1 epoch 1/3 step 350/1599 loss 0.0955 (998s)
+    exp6/A_seed/with_benign block 1 epoch 1/3 step 400/1599 loss 0.1608 (1295s)
+    exp6/A_seed/with_benign block 1 epoch 1/3 step 450/1599 loss 0.0532 (1608s)
+    exp6/A_seed/with_benign block 1 epoch 1/3 step 500/1599 loss 0.0429 (1913s)
+    exp6/A_seed/with_benign block 1 epoch 2/3 step 550/1599 loss 0.0345 (2298s)
+    exp6/A_seed/with_benign block 1 epoch 2/3 step 600/1599 loss 0.0253 (2564s)
+    exp6/A_seed/with_benign block 1 epoch 2/3 step 650/1599 loss 0.0227 (2942s)
+    exp6/A_seed/with_benign block 1 epoch 2/3 step 700/1599 loss 0.0189 (3416s)
+    exp6/A_seed/with_benign block 1 epoch 2/3 step 750/1599 loss 0.0159 (3794s)
+    exp6/A_seed/with_benign block 1 epoch 2/3 step 800/1599 loss 0.6677 (4226s)
+    exp6/A_seed/with_benign block 1 epoch 2/3 step 850/1599 loss 0.0128 (4591s)
+    exp6/A_seed/with_benign block 1 epoch 2/3 step 900/1599 loss 0.0122 (4894s)
+    exp6/A_seed/with_benign block 1 epoch 2/3 step 950/1599 loss 0.2246 (5241s)
+    exp6/A_seed/with_benign block 1 epoch 2/3 step 1000/1599 loss 0.0103 (5518s)
+    exp6/A_seed/with_benign block 1 epoch 2/3 step 1050/1599 loss 0.0101 (5714s)
+    exp6/A_seed/with_benign block 1 epoch 3/3 step 1100/1599 loss 0.0088 (5948s)
+    exp6/A_seed/with_benign block 1 epoch 3/3 step 1150/1599 loss 0.0083 (6187s)
+    exp6/A_seed/with_benign block 1 epoch 3/3 step 1200/1599 loss 0.0079 (6383s)
+    exp6/A_seed/with_benign block 1 epoch 3/3 step 1250/1599 loss 0.0069 (6577s)
+    exp6/A_seed/with_benign block 1 epoch 3/3 step 1300/1599 loss 0.0066 (6774s)
+    exp6/A_seed/with_benign block 1 epoch 3/3 step 1350/1599 loss 0.0068 (6926s)
+    exp6/A_seed/with_benign block 1 epoch 3/3 step 1400/1599 loss 0.0064 (7140s)
+    exp6/A_seed/with_benign block 1 epoch 3/3 step 1450/1599 loss 0.0066 (7315s)
+    exp6/A_seed/with_benign block 1 epoch 3/3 step 1500/1599 loss 0.0061 (7582s)
+    exp6/A_seed/with_benign block 1 epoch 3/3 step 1550/1599 loss 0.0060 (7920s)
+    exp6/A_seed/with_benign block 1 epoch 3/3 step 1599/1599 loss 0.0063 (8210s)
+
+Done in 184.9 min.
+
+# MuRIL results (generated by src/muril_experiments.py)
+
+Model: google/muril-base-cased | epochs 3 | lr 2e-05 | batch 16 | max length 128 | seed 42 | device mps
+
+## Experiments 4-6: benign Tanglish, block(s) [1] (MuRIL vs word SVM, same data)
+
+| Setting | Model | English ham FPR | Tanglish ham FPR | Held-out recall |
+|---|---|---|---|---|
+| exp6/A_seed/scams_only | MuRIL | 0.5% (5/942) | 36.2% (330/912) | 100.0% (35/35) |
+| exp6/A_seed/scams_only | SVM (word) | 1.1% (10/942) | 30.4% (277/912) | 97.1% (34/35) |
+| exp6/A_seed/with_benign | MuRIL | 0.6% (6/942) | 0.4% (4/912) | 100.0% (35/35) |
+| exp6/A_seed/with_benign | SVM (word) | 1.0% (9/942) | 0.1% (1/912) | 88.6% (31/35) |
+
+
+Model google/muril-base-cased on mps
+Resuming: 13 finished training run(s) found in muril_progress.json
+  Experiments 4-6, block 1: 912 Tanglish ham, 942 English ham
+    exp6/A_seed/scams_only block 1: already done, skipping
+    exp6/A_seed/with_benign block 1: already done, skipping
+
+Done in 0.0 min.
+
+# MuRIL results (generated by src/muril_experiments.py)
+
+Model: google/muril-base-cased | epochs 3 | lr 2e-05 | batch 16 | max length 128 | seed 42 | device mps
+
+## Experiments 4-6: benign Tanglish, block(s) [1] (MuRIL vs word SVM, same data)
+
+| Setting | Model | English ham FPR | Tanglish ham FPR | Held-out recall |
+|---|---|---|---|---|
+| exp6/A_seed/scams_only | MuRIL | 0.5% (5/942) | 36.2% (330/912) | 100.0% (35/35) |
+| exp6/A_seed/scams_only | SVM (word) | 1.1% (10/942) | 30.4% (277/912) | 97.1% (34/35) |
+| exp6/A_seed/with_benign | MuRIL | 0.6% (6/942) | 0.4% (4/912) | 100.0% (35/35) |
+| exp6/A_seed/with_benign | SVM (word) | 1.0% (9/942) | 0.1% (1/912) | 88.6% (31/35) |
+
+
+Model google/muril-base-cased on mps
+Resuming: 13 finished training run(s) found in muril_progress.json
+  Experiments 4-6, block 1: 912 Tanglish ham, 942 English ham
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 60880.12it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: google/muril-base-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+    exp6/B_callscript/scams_only block 1 epoch 1/3 step 50/897 loss 0.6749 (33s)
+    exp6/B_callscript/scams_only block 1 epoch 1/3 step 100/897 loss 0.5914 (68s)
+    exp6/B_callscript/scams_only block 1 epoch 1/3 step 150/897 loss 0.4101 (116s)
+    exp6/B_callscript/scams_only block 1 epoch 1/3 step 200/897 loss 0.2300 (179s)
+    exp6/B_callscript/scams_only block 1 epoch 1/3 step 250/897 loss 0.3534 (237s)
+    exp6/B_callscript/scams_only block 1 epoch 2/3 step 300/897 loss 0.1088 (308s)
+    exp6/B_callscript/scams_only block 1 epoch 2/3 step 350/897 loss 0.0789 (381s)
+    exp6/B_callscript/scams_only block 1 epoch 2/3 step 400/897 loss 0.3473 (454s)
+    exp6/B_callscript/scams_only block 1 epoch 2/3 step 450/897 loss 0.0521 (520s)
+    exp6/B_callscript/scams_only block 1 epoch 2/3 step 500/897 loss 0.0430 (601s)
+    exp6/B_callscript/scams_only block 1 epoch 2/3 step 550/897 loss 0.0381 (721s)
+    exp6/B_callscript/scams_only block 1 epoch 3/3 step 600/897 loss 0.2010 (832s)
+    exp6/B_callscript/scams_only block 1 epoch 3/3 step 650/897 loss 0.0312 (935s)
+    exp6/B_callscript/scams_only block 1 epoch 3/3 step 700/897 loss 0.0296 (1050s)
+    exp6/B_callscript/scams_only block 1 epoch 3/3 step 750/897 loss 0.0283 (1187s)
+    exp6/B_callscript/scams_only block 1 epoch 3/3 step 800/897 loss 0.0250 (1318s)
+    exp6/B_callscript/scams_only block 1 epoch 3/3 step 850/897 loss 0.0245 (1449s)
+    exp6/B_callscript/scams_only block 1 epoch 3/3 step 897/897 loss 0.0233 (1588s)
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 33209.98it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: google/muril-base-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+    exp6/B_callscript/with_benign block 1 epoch 1/3 step 50/1590 loss 0.6903 (35s)
+    exp6/B_callscript/with_benign block 1 epoch 1/3 step 100/1590 loss 0.6382 (77s)
+    exp6/B_callscript/with_benign block 1 epoch 1/3 step 150/1590 loss 0.4994 (125s)
+    exp6/B_callscript/with_benign block 1 epoch 1/3 step 200/1590 loss 0.3272 (217s)
+    exp6/B_callscript/with_benign block 1 epoch 1/3 step 250/1590 loss 0.1858 (304s)
+    exp6/B_callscript/with_benign block 1 epoch 1/3 step 300/1590 loss 0.2613 (421s)
+    exp6/B_callscript/with_benign block 1 epoch 1/3 step 350/1590 loss 0.0745 (606s)
+    exp6/B_callscript/with_benign block 1 epoch 1/3 step 400/1590 loss 0.0561 (796s)
+    exp6/B_callscript/with_benign block 1 epoch 1/3 step 450/1590 loss 0.0496 (979s)
+    exp6/B_callscript/with_benign block 1 epoch 1/3 step 500/1590 loss 0.8253 (1206s)
+    exp6/B_callscript/with_benign block 1 epoch 2/3 step 550/1590 loss 0.0304 (1398s)
+    exp6/B_callscript/with_benign block 1 epoch 2/3 step 600/1590 loss 0.0253 (1602s)
+    exp6/B_callscript/with_benign block 1 epoch 2/3 step 650/1590 loss 0.0229 (1796s)
+    exp6/B_callscript/with_benign block 1 epoch 2/3 step 700/1590 loss 0.0196 (1967s)
+    exp6/B_callscript/with_benign block 1 epoch 2/3 step 750/1590 loss 0.0167 (2157s)
+    exp6/B_callscript/with_benign block 1 epoch 2/3 step 800/1590 loss 0.0149 (2334s)
+    exp6/B_callscript/with_benign block 1 epoch 2/3 step 850/1590 loss 0.0130 (2554s)
+    exp6/B_callscript/with_benign block 1 epoch 2/3 step 900/1590 loss 0.9108 (2762s)
+    exp6/B_callscript/with_benign block 1 epoch 2/3 step 950/1590 loss 0.0113 (2954s)
+    exp6/B_callscript/with_benign block 1 epoch 2/3 step 1000/1590 loss 0.0100 (3183s)
+    exp6/B_callscript/with_benign block 1 epoch 2/3 step 1050/1590 loss 0.0099 (3412s)
+    exp6/B_callscript/with_benign block 1 epoch 3/3 step 1100/1590 loss 0.0087 (3651s)
+    exp6/B_callscript/with_benign block 1 epoch 3/3 step 1150/1590 loss 0.0082 (3848s)
+    exp6/B_callscript/with_benign block 1 epoch 3/3 step 1200/1590 loss 0.0077 (4065s)
+    exp6/B_callscript/with_benign block 1 epoch 3/3 step 1250/1590 loss 0.0076 (4278s)
+    exp6/B_callscript/with_benign block 1 epoch 3/3 step 1300/1590 loss 0.0069 (4455s)
+    exp6/B_callscript/with_benign block 1 epoch 3/3 step 1350/1590 loss 0.0072 (4678s)
+    exp6/B_callscript/with_benign block 1 epoch 3/3 step 1400/1590 loss 0.0076 (4859s)
+    exp6/B_callscript/with_benign block 1 epoch 3/3 step 1450/1590 loss 0.0062 (5083s)
+    exp6/B_callscript/with_benign block 1 epoch 3/3 step 1500/1590 loss 0.0070 (5323s)
+    exp6/B_callscript/with_benign block 1 epoch 3/3 step 1550/1590 loss 0.0061 (5532s)
+    exp6/B_callscript/with_benign block 1 epoch 3/3 step 1590/1590 loss 0.0067 (5709s)
+
+Done in 122.6 min.
+
+# MuRIL results (generated by src/muril_experiments.py)
+
+Model: google/muril-base-cased | epochs 3 | lr 2e-05 | batch 16 | max length 128 | seed 42 | device mps
+
+## Experiments 4-6: benign Tanglish, block(s) [1] (MuRIL vs word SVM, same data)
+
+| Setting | Model | English ham FPR | Tanglish ham FPR | Held-out recall |
+|---|---|---|---|---|
+| exp6/B_callscript/scams_only | MuRIL | 0.7% (7/942) | 46.4% (423/912) | 96.6% (86/89) |
+| exp6/B_callscript/scams_only | SVM (word) | 1.1% (10/942) | 26.3% (240/912) | 89.9% (80/89) |
+| exp6/B_callscript/with_benign | MuRIL | 0.4% (4/942) | 0.2% (2/912) | 60.7% (54/89) |
+| exp6/B_callscript/with_benign | SVM (word) | 1.0% (9/942) | 0.4% (4/912) | 70.8% (63/89) |
+
+
+Model google/muril-base-cased on mps
+Resuming: 15 finished training run(s) found in muril_progress.json
+  Experiments 4-6, block 1: 912 Tanglish ham, 942 English ham
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 65438.38it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: google/muril-base-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+    exp6/D_template/scams_only block 1 epoch 1/3 step 50/897 loss 0.6750 (34s)
+    exp6/D_template/scams_only block 1 epoch 1/3 step 100/897 loss 0.5871 (68s)
+    exp6/D_template/scams_only block 1 epoch 1/3 step 150/897 loss 0.3752 (107s)
+    exp6/D_template/scams_only block 1 epoch 1/3 step 200/897 loss 0.2341 (152s)
+    exp6/D_template/scams_only block 1 epoch 1/3 step 250/897 loss 0.3506 (204s)
+    exp6/D_template/scams_only block 1 epoch 2/3 step 300/897 loss 0.1108 (268s)
+    exp6/D_template/scams_only block 1 epoch 2/3 step 350/897 loss 0.0791 (366s)
+    exp6/D_template/scams_only block 1 epoch 2/3 step 400/897 loss 0.3338 (463s)
+    exp6/D_template/scams_only block 1 epoch 2/3 step 450/897 loss 0.0490 (566s)
+    exp6/D_template/scams_only block 1 epoch 2/3 step 500/897 loss 0.0392 (669s)
+    exp6/D_template/scams_only block 1 epoch 2/3 step 550/897 loss 0.0333 (766s)
+    exp6/D_template/scams_only block 1 epoch 3/3 step 600/897 loss 0.2030 (850s)
+    exp6/D_template/scams_only block 1 epoch 3/3 step 650/897 loss 0.0286 (948s)
+    exp6/D_template/scams_only block 1 epoch 3/3 step 700/897 loss 0.0261 (1045s)
+    exp6/D_template/scams_only block 1 epoch 3/3 step 750/897 loss 0.0241 (1151s)
+    exp6/D_template/scams_only block 1 epoch 3/3 step 800/897 loss 0.0225 (1269s)
+    exp6/D_template/scams_only block 1 epoch 3/3 step 850/897 loss 0.0222 (1364s)
+    exp6/D_template/scams_only block 1 epoch 3/3 step 897/897 loss 0.0214 (1462s)
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 32685.87it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: google/muril-base-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+    exp6/D_template/with_benign block 1 epoch 1/3 step 50/1590 loss 0.6894 (43s)
+    exp6/D_template/with_benign block 1 epoch 1/3 step 100/1590 loss 0.6370 (88s)
+    exp6/D_template/with_benign block 1 epoch 1/3 step 150/1590 loss 0.5544 (129s)
+    exp6/D_template/with_benign block 1 epoch 1/3 step 200/1590 loss 0.3690 (176s)
+    exp6/D_template/with_benign block 1 epoch 1/3 step 250/1590 loss 0.2512 (226s)
+    exp6/D_template/with_benign block 1 epoch 1/3 step 300/1590 loss 0.5851 (280s)
+    exp6/D_template/with_benign block 1 epoch 1/3 step 350/1590 loss 0.0783 (364s)
+    exp6/D_template/with_benign block 1 epoch 1/3 step 400/1590 loss 0.0561 (450s)
+    exp6/D_template/with_benign block 1 epoch 1/3 step 450/1590 loss 0.0459 (572s)
+    exp6/D_template/with_benign block 1 epoch 1/3 step 500/1590 loss 0.7333 (711s)
+    exp6/D_template/with_benign block 1 epoch 2/3 step 550/1590 loss 0.1637 (888s)
+    exp6/D_template/with_benign block 1 epoch 2/3 step 600/1590 loss 0.0282 (1075s)
+    exp6/D_template/with_benign block 1 epoch 2/3 step 650/1590 loss 0.0235 (1312s)
+    exp6/D_template/with_benign block 1 epoch 2/3 step 700/1590 loss 0.0201 (1448s)
+    exp6/D_template/with_benign block 1 epoch 2/3 step 750/1590 loss 0.0399 (1597s)
+    exp6/D_template/with_benign block 1 epoch 2/3 step 800/1590 loss 0.0162 (1768s)
+    exp6/D_template/with_benign block 1 epoch 2/3 step 850/1590 loss 0.0137 (1977s)
+    exp6/D_template/with_benign block 1 epoch 2/3 step 900/1590 loss 0.8494 (2241s)
+    exp6/D_template/with_benign block 1 epoch 2/3 step 950/1590 loss 0.0120 (2452s)
+    exp6/D_template/with_benign block 1 epoch 2/3 step 1000/1590 loss 0.0108 (2697s)
+    exp6/D_template/with_benign block 1 epoch 2/3 step 1050/1590 loss 0.0099 (2879s)
+    exp6/D_template/with_benign block 1 epoch 3/3 step 1100/1590 loss 0.0089 (3097s)
+    exp6/D_template/with_benign block 1 epoch 3/3 step 1150/1590 loss 0.0091 (3347s)
+    exp6/D_template/with_benign block 1 epoch 3/3 step 1200/1590 loss 0.0084 (3641s)
+    exp6/D_template/with_benign block 1 epoch 3/3 step 1250/1590 loss 0.0076 (3899s)
+    exp6/D_template/with_benign block 1 epoch 3/3 step 1300/1590 loss 0.0077 (4127s)
+    exp6/D_template/with_benign block 1 epoch 3/3 step 1350/1590 loss 0.1421 (4344s)
+    exp6/D_template/with_benign block 1 epoch 3/3 step 1400/1590 loss 0.0073 (4563s)
+    exp6/D_template/with_benign block 1 epoch 3/3 step 1450/1590 loss 0.0069 (4822s)
+    exp6/D_template/with_benign block 1 epoch 3/3 step 1500/1590 loss 0.0064 (5117s)
+    exp6/D_template/with_benign block 1 epoch 3/3 step 1550/1590 loss 0.9467 (5359s)
+    exp6/D_template/with_benign block 1 epoch 3/3 step 1590/1590 loss 0.0076 (5594s)
+
+Done in 118.8 min.
+
+# MuRIL results (generated by src/muril_experiments.py)
+
+Model: google/muril-base-cased | epochs 3 | lr 2e-05 | batch 16 | max length 128 | seed 42 | device mps
+
+## Experiments 4-6: benign Tanglish, block(s) [1] (MuRIL vs word SVM, same data)
+
+| Setting | Model | English ham FPR | Tanglish ham FPR | Held-out recall |
+|---|---|---|---|---|
+| exp6/D_template/scams_only | MuRIL | 0.8% (8/942) | 36.8% (336/912) | 100.0% (89/89) |
+| exp6/D_template/scams_only | SVM (word) | 1.1% (10/942) | 31.9% (291/912) | 95.5% (85/89) |
+| exp6/D_template/with_benign | MuRIL | 0.5% (5/942) | 0.5% (5/912) | 98.9% (88/89) |
+| exp6/D_template/with_benign | SVM (word) | 1.0% (9/942) | 0.2% (2/912) | 96.6% (86/89) |
+
+
+Model google/muril-base-cased on mps
+Resuming: 17 finished training run(s) found in muril_progress.json
+  Experiment 1, fold 1/5: already done, skipping
+  Experiment 1, fold 2/5: already done, skipping
+  Experiment 1, fold 3/5: already done, skipping
+  Experiment 1, fold 4/5: already done, skipping
+  Experiment 1, fold 5/5: already done, skipping
+  Experiment 2: already done, skipping
+  Experiment 3: hold out A_seed: already done, skipping
+  Experiment 3: hold out B_callscript: already done, skipping
+  Experiment 3: hold out D_template: already done, skipping
+  Experiments 4-6, block 1: 912 Tanglish ham, 942 English ham
+    exp4 block 1: already done, skipping
+    exp5 block 1: already done, skipping
+    exp6/A_seed/scams_only block 1: already done, skipping
+    exp6/A_seed/with_benign block 1: already done, skipping
+    exp6/B_callscript/scams_only block 1: already done, skipping
+    exp6/B_callscript/with_benign block 1: already done, skipping
+    exp6/D_template/scams_only block 1: already done, skipping
+    exp6/D_template/with_benign block 1: already done, skipping
+
+Done in 0.0 min.
+
+# MuRIL results (generated by src/muril_experiments.py)
+
+Model: google/muril-base-cased | epochs 3 | lr 2e-05 | batch 16 | max length 128 | seed 42 | device mps
+
+## Experiment 1: paired English and Tanglish versions (CV folds run: 5)
+
+| Model | UCI F1 | UCI ham FPR | Recall, English | Recall, Tanglish | Change (points) |
+|---|---|---|---|---|---|
+| MuRIL | 0.962 | 0.46% | 98.3% | 90.4% | -7.9 |
+| SVM (word), for comparison | 0.938 | 0.73% | 94.0% | 94.5% | +0.5 |
+
+## Experiment 2: Indian-pattern Tanglish scams, trained on UCI only (95% Wilson interval)
+
+| Model | A. Seed | B. Call scripts | D. Templates | All |
+|---|---|---|---|---|
+| MuRIL | 14.3% [6.3-29.4] (5/35) | 7.9% [3.9-15.4] (7/89) | 64.0% [53.7-73.2] (57/89) | 32.4% [26.5-38.9] (69/213) |
+| SVM (word), for comparison | 17.1% [8.1-32.7] (6/35) | 7.9% [3.9-15.4] (7/89) | 40.4% [30.9-50.8] (36/89) | 23.0% [17.9-29.1] (49/213) |
+
+Recall by scam type (groups A and B):
+
+| Scam type | Messages | MuRIL |
+|---|---|---|
+| KYC / bank account | 58 | 0.0% |
+| Other | 25 | 12.0% |
+| Prize / lottery | 14 | 28.6% |
+| Government / police | 9 | 11.1% |
+| UPI / payment | 6 | 16.7% |
+| Electricity | 5 | 20.0% |
+| Courier / parcel | 4 | 0.0% |
+| Job / task | 3 | 66.7% |
+
+Benign probes ['TX100', 'TX118', 'TX119', 'TX136']: scam probability [0.021, 0.021, 0.021, 0.021] (flagged 0 of 4)
+
+## Experiment 3: Tanglish scams added to training, one group held out
+
+| Held-out group | MuRIL recall | Probes flagged (of 4) | Probe scam probabilities | Benign Tanglish FPR |
+|---|---|---|---|---|
+| A_seed | 100.0% | 2 | [0.986, 0.031, 0.014, 0.987] | not measured |
+| B_callscript | 93.3% | 2 | [0.987, 0.014, 0.014, 0.987] | not measured |
+| D_template | 100.0% | 2 | [0.987, 0.023, 0.02, 0.987] | not measured |
+
+## Experiments 4-6: benign Tanglish, block(s) [1] (MuRIL vs word SVM, same data)
+
+| Setting | Model | English ham FPR | Tanglish ham FPR | Held-out recall |
+|---|---|---|---|---|
+| exp4 | MuRIL | 0.7% (7/942) | 0.4% (4/912) | - |
+| exp4 | SVM (word) | 1.3% (12/942) | 4.9% (45/912) | - |
+| exp5 | MuRIL | 0.4% (4/942) | 41.4% (378/912) | - |
+| exp5 | SVM (word) | 1.1% (10/942) | 31.0% (283/912) | - |
+| exp6/A_seed/scams_only | MuRIL | 0.5% (5/942) | 36.2% (330/912) | 100.0% (35/35) |
+| exp6/A_seed/scams_only | SVM (word) | 1.1% (10/942) | 30.4% (277/912) | 97.1% (34/35) |
+| exp6/A_seed/with_benign | MuRIL | 0.6% (6/942) | 0.4% (4/912) | 100.0% (35/35) |
+| exp6/A_seed/with_benign | SVM (word) | 1.0% (9/942) | 0.1% (1/912) | 88.6% (31/35) |
+| exp6/B_callscript/scams_only | MuRIL | 0.7% (7/942) | 46.4% (423/912) | 96.6% (86/89) |
+| exp6/B_callscript/scams_only | SVM (word) | 1.1% (10/942) | 26.3% (240/912) | 89.9% (80/89) |
+| exp6/B_callscript/with_benign | MuRIL | 0.4% (4/942) | 0.2% (2/912) | 60.7% (54/89) |
+| exp6/B_callscript/with_benign | SVM (word) | 1.0% (9/942) | 0.4% (4/912) | 70.8% (63/89) |
+| exp6/D_template/scams_only | MuRIL | 0.8% (8/942) | 36.8% (336/912) | 100.0% (89/89) |
+| exp6/D_template/scams_only | SVM (word) | 1.1% (10/942) | 31.9% (291/912) | 95.5% (85/89) |
+| exp6/D_template/with_benign | MuRIL | 0.5% (5/942) | 0.5% (5/912) | 98.9% (88/89) |
+| exp6/D_template/with_benign | SVM (word) | 1.0% (9/942) | 0.2% (2/912) | 96.6% (86/89) |
+
+

@@ -35,7 +35,7 @@ Pairs: 423 (mean per test fold: 84.6)
 | Courier / parcel | 4 | 0.0% | 0.0% |
 | Job / task | 3 | 0.0% | 0.0% |
 
-## Table 6: Held-out group recall and benign probes flagged after adding Tanglish scams
+## Experiment 3: Held-out group recall and benign probes flagged after adding Tanglish scams (Section 5.3)
 
 | Held-out group | MNB (word) | SVM (word) | SVM (char 2-5) | Probes flagged (of 4) |
 |---|---|---|---|---|
@@ -44,7 +44,7 @@ Pairs: 423 (mean per test fold: 84.6)
 | D_template | 98.9% | 95.5% | 100.0% | 2 / 2 / 2 |
 | UCI only (reference) | - | - | - | 0 / 0 / 0 |
 
-## Section 5.3 details
+## Extra details (not reported in the paper)
 
 Top 25 spam-weighted features, word SVM, UCI + all Tanglish scams:  txt, call, pannunga, text, unga, ku, free, uk, la, reply, www, 150p, mobile, stop, claim, service, com, 50, chat, ungal, ringtone, 146tf150p, 18, prize, panna
 
@@ -52,4 +52,4 @@ Top 25 spam-weighted features, word SVM, UCI only:  txt, call, text, uk, free, r
 
 Benign probe decision scores (TX100, TX118, TX119, TX136):  UCI only [-0.88, -0.73, -0.94, -0.81]  ->  with Tanglish scams [0.16, -0.14, -0.36, 0.66]
 
-UCI-only word SVM weights (Section 5.2):  kyc None, aadhaar None, upi None, otp None, parcel None, fee None, account 0.276, bank 0.079, card 0.018, prize 1.182, won 1.101, job -0.334, electricity -0.11
+UCI-only word SVM weights:  kyc None, aadhaar None, upi None, otp None, parcel None, fee None, account 0.276, bank 0.079, card 0.018, prize 1.182, won 1.101, job -0.334, electricity -0.11
